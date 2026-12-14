@@ -7,7 +7,7 @@ export const productos = [
     precio: 45.99,
     categoria: "Mecánico",
     tipo: "TKL",
-    imagen: "public/imagenes/redragon-kumara.png",
+    imagen: "/imagenes/redragon-kumara.png",
     descripcion: "Teclado mecánico compacto con iluminación RGB."
   },
   {
@@ -17,7 +17,7 @@ export const productos = [
     precio: 59.99,
     categoria: "Membrana",
     tipo: "Completo",
-    imagen: "public/imagenes/logitech-g213.png",
+    imagen: "/imagenes/logitech-g213.png",
     descripcion: "Teclado gaming resistente con iluminación RGB."
   },
   {
@@ -27,7 +27,7 @@ export const productos = [
     precio: 129.99,
     categoria: "Mecánico",
     tipo: "Completo",
-    imagen: "public/imagenes/razer-blackwidow.jpg",
+    imagen: "/imagenes/razer-blackwidow.jpg",
     descripcion: "Teclado mecánico diseñado para gaming competitivo."
   },
   {
@@ -37,7 +37,7 @@ export const productos = [
     precio: 69.99,
     categoria: "Membrana",
     tipo: "Completo",
-    imagen: "public/imagenes/corsair-k55.webp",
+    imagen: "/imagenes/corsair-k55.webp",
     descripcion: "Teclado RGB con controles multimedia."
   },
   {
@@ -47,7 +47,7 @@ export const productos = [
     precio: 99.99,
     categoria: "Mecánico",
     tipo: "TKL",
-    imagen: "public/imagenes/hyperx-alloy.jpg",
+    imagen: "/imagenes/hyperx-alloy.jpg",
     descripcion: "Teclado mecánico compacto con estructura de aluminio."
   },
   {
@@ -57,7 +57,7 @@ export const productos = [
     precio: 119.99,
     categoria: "Mecánico",
     tipo: "Completo",
-    imagen:"/imagenes/asus-rog.jpg",
+    imagen: "/imagenes/asus-rog.jpg",
     descripcion: "Teclado gaming con iluminación Aura Sync RGB."
   }
 ];
